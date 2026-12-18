@@ -1,7 +1,8 @@
-# Dashcam firmware – feedback
+# Dashcam Firmware – feedback
 
 Bug reports and ideas for our community firmware for dashcams.
 Camera models today: **VIOFO A329S**.
+Project website: **[dashcam-firmware.github.io](https://dashcam-firmware.github.io/)**
 
 This is an independent community project. It is not made, supported or endorsed by VIOFO.
 The firmware source is not published here – this repository only collects reports and ideas.
