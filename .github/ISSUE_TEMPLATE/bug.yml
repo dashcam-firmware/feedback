@@ -19,7 +19,7 @@ body:
     id: version
     attributes:
       label: Firmware version
-      description: Shown in the app under Settings (Camera › System) and in the camera menu.
+      description: Filled in by the app when you use "Report a problem". Otherwise see the camera menu (System settings, firmware version).
       placeholder: e.g. 1.0
     validations:
       required: true
