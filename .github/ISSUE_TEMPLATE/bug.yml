@@ -1,0 +1,84 @@
+name: Bug report
+description: Something does not work as it should
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Please do not post passwords, the recovery code, Wi-Fi passwords or keys.
+  - type: dropdown
+    id: model
+    attributes:
+      label: Camera model
+      options:
+        - VIOFO A329S
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Firmware version
+      description: Shown in the app under Settings (Camera › System) and in the camera menu.
+      placeholder: e.g. 1.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      description: The steps that lead to it, if you know them. How often does it happen?
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Date and approximate time – it helps to find it in the log.
+  - type: dropdown
+    id: power
+    attributes:
+      label: Power
+      options:
+        - Hardwire kit with ignition (ACC) wire
+        - Hardwire kit without ignition wire
+        - USB / cigarette lighter
+        - Other / not sure
+  - type: dropdown
+    id: storage
+    attributes:
+      label: Storage
+      options:
+        - microSD card
+        - SSD
+        - microSD card and SSD
+        - Not sure
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where did you see it?
+      multiple: true
+      options:
+        - On the camera
+        - In the app on a phone
+        - In the app on a tablet
+        - In the app on a computer
+        - In an alert / e-mail / backup
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: The lines around the problem from the camera's event log or debug log. Read them first – no passwords.
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: My report contains no passwords, recovery code, keys or tokens.
+          required: true
