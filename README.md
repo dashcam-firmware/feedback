@@ -24,3 +24,9 @@ The firmware source is not published here – this repository only collects repo
 - **Never post** passwords, the recovery code, Wi-Fi passwords, keys or tokens.
 - The camera's logs leave out passwords and shorten places and serial numbers, but **read a log before you attach it**.
 - Avoid videos or pictures that show other people or number plates unless they are needed for the report.
+
+## Support the project
+
+The firmware is free and the same for everyone – there are no paid features.
+If it helps you and you want to, you can leave a voluntary tip on **[Ko-fi](https://ko-fi.com/dashcamfirmware)**.
+Tips support the ongoing work and help buy test cameras of other models.
