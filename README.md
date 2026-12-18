@@ -6,6 +6,13 @@ Camera models today: **VIOFO A329S**.
 This is an independent community project. It is not made, supported or endorsed by VIOFO.
 The firmware source is not published here – this repository only collects reports and ideas.
 
+## Warranty and risk
+
+- This firmware is **unofficial**. It is not made, tested or endorsed by VIOFO, and VIOFO support cannot help with it.
+- You install it **at your own risk**. Changing the firmware may affect your warranty.
+- **Before any warranty claim or service, put the original VIOFO firmware back** (download it from VIOFO's website and
+  install it the usual way from the memory card). This always works: our firmware never changes the camera's boot loader.
+
 ## How to report
 
 1. Search the [existing issues](../../issues) first. If yours is already there, add a 👍 and any new details as a comment.
