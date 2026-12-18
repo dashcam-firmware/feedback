@@ -1,7 +1,7 @@
 name: Idea
 description: A new feature or a better way to do something
 title: "[Idea] "
-labels: ["idea"]
+labels: ["idea", "model: A329S"]
 body:
   - type: dropdown
     id: model
