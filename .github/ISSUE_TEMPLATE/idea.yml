@@ -1,0 +1,38 @@
+name: Idea
+description: A new feature or a better way to do something
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: dropdown
+    id: model
+    attributes:
+      label: Camera model
+      options:
+        - VIOFO A329S
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: When would it help?
+      description: The situation where you would use it – this helps us to decide and to build it right.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Other cameras or apps that do it well, pictures, links.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: My idea contains no passwords, keys or personal data.
+          required: true
